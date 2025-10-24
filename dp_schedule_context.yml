@@ -1,0 +1,573 @@
+
+
+
+tiempo_promedio_por_plano:
+  description: "Cantidad promedio de minutos disponibles para ejecutar y repetir cada plano durante el rodaje."
+  technical_implications:
+    - "Define cuántas repeticiones puede realizar el Director para lograr el resultado deseado."
+    - "Mientras más tiempo por plano, más oportunidades hay para ajustes de cámara, actuación o blocking."
+    - "Menor tiempo por plano implica rodar de forma más rápida y eficiente, pero con menos margen de corrección."
+    - "En comerciales, la aprobación del plano puede requerir revisión por parte del productor, agencia y cliente, lo que incrementa el tiempo necesario por plano."
+  creative_consequences:
+    - "Más tiempo por plano permite al Director explorar matices de actuación y composición visual."
+    - "Poco tiempo por plano puede limitar la calidad interpretativa o visual si se requiere velocidad de ejecución."
+    - "Cuando la acción del plano es larga (por ejemplo, una canción completa o una toma continua), se necesita más tiempo para repetir y perfeccionar la ejecución."
+  logistical_impact:
+    - "Aumentar el tiempo por plano reduce la cantidad total de planos o escenas que pueden filmarse en una jornada."
+    - "Escenas con acciones cortas (menos de 10 segundos) pueden ejecutarse varias veces en pocos minutos."
+    - "Acciones largas (como performances musicales) pueden consumir todo el tiempo asignado a un plano, limitando el número de repeticiones posibles."
+  best_practices:
+    - "Asigna más tiempo por plano cuando intervienen múltiples partes en la aprobación del contenido (cliente, agencia, productor)."
+    - "Reduce el tiempo por plano solo cuando la acción sea breve o sencilla de ejecutar."
+    - "Planifica tiempos de repetición realistas según la duración y complejidad de cada acción filmada."
+
+
+
+tiempo_promedio_por_plano:
+  description: "Cantidad promedio de minutos disponibles para ejecutar y repetir cada plano durante el rodaje."
+  technical_implications:
+    - "Define cuántas repeticiones puede realizar el Director para lograr el resultado deseado."
+    - "Mientras más tiempo por plano, más oportunidades hay para ajustes de cámara, actuación o blocking."
+    - "Menor tiempo por plano implica rodar de forma más rápida y eficiente, pero con menos margen de corrección."
+    - "En comerciales, la aprobación del plano puede requerir revisión por parte del productor, agencia y cliente, lo que incrementa el tiempo necesario por plano."
+  creative_consequences:
+    - "Más tiempo por plano permite al Director explorar matices de actuación y composición visual."
+    - "Poco tiempo por plano puede limitar la calidad interpretativa o visual si se requiere velocidad de ejecución."
+    - "Cuando la acción del plano es larga (por ejemplo, una canción completa o una toma continua), se necesita más tiempo para repetir y perfeccionar la ejecución."
+  logistical_impact:
+    - "Aumentar el tiempo por plano reduce la cantidad total de planos o escenas que pueden filmarse en una jornada."
+    - "Escenas con acciones cortas (menos de 10 segundos) pueden ejecutarse varias veces en pocos minutos."
+    - "Acciones largas (como performances musicales) pueden consumir todo el tiempo asignado a un plano, limitando el número de repeticiones posibles."
+    - "El nivel de preparación del talento frente a cámara impacta directamente el tiempo por plano: un talento que domina sus líneas o acciones reduce significativamente las repeticiones necesarias."
+  best_practices:
+    - "Asigna más tiempo por plano cuando intervienen múltiples partes en la aprobación del contenido (cliente, agencia, productor)."
+    - "Reduce el tiempo por plano solo cuando la acción sea breve o sencilla de ejecutar."
+    - "Planifica tiempos de repetición realistas según la duración y complejidad de cada acción filmada."
+    - "Durante preproducción, procura ensayos con el talento y el Director para minimizar repeticiones y optimizar el tiempo en set."
+
+
+
+tiempo_ajuste_entre_plano:
+  description: "Tiempo promedio que el Director de Fotografía (DP) necesita para mover cámara y luces y preparar el siguiente ángulo de cámara."
+  technical_implications:
+    - "Incluye los movimientos de cámara, ajustes de iluminación y posibles cambios de lente o encuadre."
+    - "El DP presenta el nuevo setup al Director, quien debe aprobarlo antes de continuar; si hay agencia, productor o cliente presentes, también intervienen en esta revisión."
+    - "Mientras más personas participan en la aprobación, más tiempo se requiere para finalizar el ajuste."
+    - "El tiempo necesario depende directamente de la cantidad de técnicos G&E disponibles: menos personal implica tiempos más largos para reconfigurar el set."
+  creative_consequences:
+    - "Más tiempo de ajuste permite al DP lograr composiciones y esquemas de iluminación más precisos y estéticamente logrados."
+    - "Menos tiempo puede resultar en fallos visuales, iluminación deficiente o inconsistencias entre planos."
+    - "Si el tiempo es insuficiente, el Director, agencia o cliente deberán decidir si aceptan esas imperfecciones o extienden el tiempo de rodaje."
+  logistical_impact:
+    - "Reducir el tiempo de ajuste entre plano puede aumentar la presión sobre el equipo de G&E, comprometiendo seguridad o calidad."
+    - "Si se asigna poco tiempo con poco crew, los tiempos estimados serán difíciles o imposibles de cumplir."
+    - "Asignar más tiempo con un crew pequeño es más económico, pero reduce la cantidad de planos o escenas que pueden filmarse en el día."
+    - "Aumentar la cantidad de técnicos G&E permite cumplir tiempos más cortos, pero incrementa los costos de producción."
+  best_practices:
+    - "Ajusta este tiempo en función del tamaño y experiencia del equipo de G&E."
+    - "Permite más tiempo si el proyecto busca resultados visuales de alto nivel o si hay múltiples personas involucradas en la aprobación del plano."
+    - "Verifica que los tiempos definidos sean realistas según la escala del proyecto, el número de luces y la complejidad de los movimientos de cámara."
+
+
+
+
+escenas_en_otro_location:
+  description: "Número de escenas que se filmarán en locaciones distintas a la principal."
+  technical_implications:
+    - "Cada nueva locación requiere un primer setup de cámara, iluminación y arte, así como un desmontaje (wrap) al finalizar."
+    - "Los traslados entre locaciones consumen tiempo de rodaje efectivo y afectan la cantidad total de escenas o planos que pueden filmarse en un día."
+    - "El tiempo de transporte, montaje y pruebas de cámara e iluminación debe incluirse en el plan de rodaje."
+  creative_consequences:
+    - "Aumentar la cantidad de locaciones incrementa la diversidad visual y enriquece el valor creativo del proyecto."
+    - "Menos locaciones tienden a producir una pieza más uniforme o estática visualmente."
+    - "Se puede lograr diversidad visual dentro de una misma locación si el espacio ofrece múltiples áreas distintas (por ejemplo: sala, cocina, patio, piscina, cuartos, oficinas, etc.)."
+  logistical_impact:
+    - "Más locaciones implican más tiempo de transporte, montaje y desmontaje, reduciendo el número de planos o escenas que pueden rodarse por jornada."
+    - "Mover el equipo a una nueva locación generalmente requiere un wrap completo y un nuevo setup, lo que incrementa los costos y los tiempos."
+    - "Si las áreas dentro de una misma locación están próximas entre sí y permiten mover cámara y luces sin desmontar completamente, se pueden simular múltiples locaciones reduciendo el impacto logístico."
+  best_practices:
+    - "Limita el número de locaciones si el objetivo es maximizar la cantidad de planos y escenas filmadas en un solo día."
+    - "Planifica locaciones multifuncionales que ofrezcan distintas áreas de filmación cercanas para mantener variedad visual sin penalizar el tiempo."
+    - "Asegúrate de incluir tiempo suficiente en el cronograma para transporte y montaje en cada nueva locación."
+
+
+
+tiempo_company_move:
+  description: "Tiempo promedio que le toma al crew trasladarse completamente de una locación a otra."
+  technical_implications:
+    - "Incluye el tiempo necesario para desmontar cámara, luces, arte y sonido en la primera locación, trasladar el equipo y volver a montar en la siguiente."
+    - "Mientras más larga sea la distancia o más voluminoso el equipo, mayor será el tiempo requerido."
+    - "Este tiempo afecta directamente la cantidad de escenas y planos que pueden filmarse en una jornada."
+  creative_consequences:
+    - "Los traslados largos pueden limitar la diversidad visual si obligan a reducir escenas o planos para mantener el cronograma."
+    - "Un company move bien planificado permite mantener la calidad del trabajo técnico y artístico sin sacrificar ritmo de rodaje."
+  logistical_impact:
+    - "Cada company move reduce el tiempo efectivo de filmación en el día."
+    - "El tráfico, la distancia entre locaciones y la cantidad de equipo técnico influyen directamente en la duración."
+    - "Company moves frecuentes o largos incrementan costos de transporte, horas de crew y posibles horas extra."
+  best_practices:
+    - "Minimiza los company moves en días con muchas escenas o planos planificados."
+    - "Agrupa escenas por locación o cercanía geográfica para optimizar el tiempo de rodaje."
+    - "Asigna tiempos realistas considerando las condiciones del tránsito y el volumen del equipo de producción."
+
+
+
+nivel_iluminacion:
+  description: "Define el nivel de complejidad del setup de iluminación, determinando el tiempo, cantidad de equipo y grado de control estético en cada escena."
+  basico:
+    description: "Setup rápido y simple usando modificadores ligeros como softboxes o difusores integrados."
+    technical_implications:
+      - "Implementación rápida, ideal para tiempos de rodaje limitados."
+      - "Uso mínimo de accesorios G&E (sin frames grandes ni flags)."
+      - "Permite menos control sobre la dirección, contraste y forma de la luz."
+    creative_consequences:
+      - "Produce una iluminación suave y funcional, pero menos modelada o estética."
+      - "Adecuado para entrevistas o situaciones donde la velocidad es prioridad sobre la precisión visual."
+    logistical_impact:
+      - "Requiere menos tiempo de montaje y menor cantidad de crew."
+      - "Ideal cuando hay recursos limitados o se filman múltiples escenas por día."
+    best_practices:
+      - "Utilízalo cuando el proyecto tenga presupuesto o tiempo reducido."
+      - "Evita usarlo en escenas que requieran un look cinematográfico o control preciso de la luz."
+  intermedio:
+    description: "Setup más elaborado con uso de frames 4x4, 8x8 o 12x12 para modificar y modelar la luz, sin utilizar flags de control detallado."
+    technical_implications:
+      - "Requiere mayor cantidad de equipo y espacio en set."
+      - "Permite manipular la calidad y dirección de la luz, pero sin control total de spill o contraste."
+      - "Aumenta el tiempo de montaje respecto al setup básico."
+    creative_consequences:
+      - "Permite una iluminación más modelada y cinematográfica."
+      - "Adecuado para piezas narrativas o publicitarias con look cuidado pero sin demanda extrema de control."
+    logistical_impact:
+      - "Requiere crew G&E de tamaño medio (al menos 3-4 técnicos)."
+      - "Aumenta el tiempo de preparación entre planos o escenas."
+    best_practices:
+      - "Ideal para producciones que buscan balance entre calidad visual y eficiencia de rodaje."
+      - "Planifica locaciones con suficiente espacio y techos altos para colocar frames grandes."
+  avanzado:
+    description: "Setup completo que incluye frames grandes y el uso de flags para controlar y modelar la luz con precisión, además de posibles rigeos de techo."
+    technical_implications:
+      - "Mayor tiempo de montaje y ajuste por plano."
+      - "Permite control total de la luz (dirección, spill, contraste y texturas)."
+      - "Puede requerir rigeos de techo o estructuras para evitar stands visibles."
+    creative_consequences:
+      - "Ofrece el máximo control estético y coherencia visual entre planos."
+      - "Permite lograr resultados cinematográficos de alto nivel y consistencia lumínica."
+    logistical_impact:
+      - "Requiere un crew G&E experimentado y numeroso (mínimo 4-6 técnicos)."
+      - "Aumenta los tiempos de montaje, desmontaje y ajustes entre planos."
+      - "Puede requerir más equipo y camiones para transporte del material adicional."
+    best_practices:
+      - "Utilízalo en producciones donde la calidad visual sea prioritaria y haya tiempo suficiente en plan de rodaje."
+      - "Prepara los setups con antelación o en paralelo para optimizar tiempos."
+      - "Considera el impacto en presupuesto y logística antes de seleccionarlo para múltiples locaciones."
+
+
+
+cantidad_luces:
+  description: "Número total de luces que el Director de Fotografía (DP) utilizará en el setup, ya sea interpretado como cantidad de fuentes o como cantidad de unidades físicas necesarias para lograr el esquema de iluminación."
+  technical_implications:
+    - "Cada luz puede representar un ángulo o función dentro del esquema de iluminación (Key, Fill, Back, Top, Set Lights, etc.)."
+    - "El número también puede reflejar la cantidad exacta de unidades necesarias para construir un solo ángulo; por ejemplo, un Key puede requerir varias luces pasando por difusiones o rebotes."
+    - "Mientras mayor sea la cantidad de luces, más tiempo requerirá el montaje, el ajuste y la alineación entre planos."
+    - "El tiempo de montaje está directamente relacionado con el tamaño del crew de G&E disponible."
+  creative_consequences:
+    - "Más luces permiten mayor control estético, modelado de la imagen y separación de planos visuales."
+    - "Menos luces pueden producir una imagen más simple o naturalista, pero limitan la flexibilidad del DP para esculpir la luz."
+    - "La decisión sobre la cantidad de luces afecta la textura, profundidad y estilo visual de la pieza."
+  logistical_impact:
+    - "Aumentar el número de luces incrementa los tiempos de montaje y desmontaje, reduciendo la cantidad de planos o escenas filmables en un día."
+    - "Más luces también implican mayor consumo eléctrico, necesidad de cableado, dimmers y distribución de potencia."
+    - "Un número elevado de luces requiere más técnicos G&E y puede demandar más camiones o almacenamiento en set."
+  best_practices:
+    - "Determina la cantidad de luces en función del look deseado, la disponibilidad de tiempo y el tamaño del crew."
+    - "Evita sobrecargar el set con más luces de las que se puedan montar y ajustar dentro del tiempo disponible."
+    - "Optimiza el uso de luces combinando fuentes que puedan servir múltiples funciones (por ejemplo, usar una misma luz como Key y Set Light según el ángulo)."
+
+
+
+cantidad_luces:
+  description: "Número total de luces que el Director de Fotografía (DP) utilizará en el setup, ya sea interpretado como cantidad de fuentes o como cantidad de unidades físicas necesarias para lograr el esquema de iluminación."
+  technical_implications:
+    - "Cada luz puede representar un ángulo o función dentro del esquema de iluminación (Key, Fill, Back, Top, Set Lights, etc.)."
+    - "El número también puede reflejar la cantidad exacta de unidades necesarias para construir un solo ángulo; por ejemplo, un Key puede requerir varias luces pasando por difusiones o rebotes."
+    - "Mientras mayor sea la cantidad de luces, más tiempo requerirá el montaje, el ajuste y la alineación entre planos."
+    - "El tiempo de montaje está directamente relacionado con el tamaño del crew de G&E disponible."
+  creative_consequences:
+    - "Más luces permiten mayor control estético, modelado de la imagen y separación de planos visuales."
+    - "Mientras más luces se seleccionen, mejor será el resultado visual al poder controlar contraste, textura y dirección de la luz con mayor precisión."
+    - "Menos luces pueden producir una imagen más simple o naturalista, pero limitan la flexibilidad del DP para esculpir la luz."
+    - "La decisión sobre la cantidad de luces afecta directamente la textura, profundidad y estilo visual de la pieza."
+  logistical_impact:
+    - "Aumentar el número de luces incrementa los tiempos de montaje y desmontaje, reduciendo la cantidad de planos o escenas filmables en un día."
+    - "Más luces también implican mayor consumo eléctrico, necesidad de cableado, dimmers y distribución de potencia."
+    - "Un número elevado de luces requiere más técnicos G&E y puede demandar más camiones o almacenamiento en set."
+  best_practices:
+    - "Determina la cantidad de luces en función del look deseado, la disponibilidad de tiempo y el tamaño del crew."
+    - "Evita sobrecargar el set con más luces de las que se puedan montar y ajustar dentro del tiempo disponible."
+    - "Optimiza el uso de luces combinando fuentes que puedan servir múltiples funciones (por ejemplo, usar una misma luz como Key y Set Light según el ángulo)."
+
+
+
+cantidad_crew_GE:
+  description: "Cantidad de técnicos de Grip & Electric (G&E) asignados al rodaje, responsables del montaje y ajuste de luces, grip y distribución eléctrica."
+  technical_implications:
+    - "Mientras más técnicos haya, más rápido se pueden montar y ajustar los setups de iluminación y cámara."
+    - "Un crew numeroso permite mover luces y equipo simultáneamente, optimizando los tiempos entre planos y escenas."
+    - "Un crew reducido limita la velocidad de montaje y puede generar cuellos de botella en rodajes con múltiples setups."
+  creative_consequences:
+    - "Más técnicos permiten dedicar tiempo adicional al refinamiento de la luz, logrando resultados visuales más cuidados y consistentes."
+    - "Con poco crew, el DP puede verse obligado a simplificar los esquemas de iluminación, reduciendo el control estético."
+  logistical_impact:
+    - "Aumentar la cantidad de G&E crew incrementa los costos de producción por día de rodaje."
+    - "Un equipo numeroso mejora la eficiencia general, permitiendo filmar más escenas y planos en menos tiempo."
+    - "Reducir el número de técnicos puede ahorrar presupuesto, pero a costa de calidad visual o cumplimiento del plan de rodaje."
+  best_practices:
+    - "Asigna el tamaño del crew según la complejidad del proyecto y el nivel de setup de iluminación seleccionado."
+    - "Para setups intermedios o avanzados, se recomienda un mínimo de 4 técnicos G&E."
+    - "Si se cuenta con poco crew, ajusta el plan de rodaje con menos planos o escenas para evitar retrasos."
+
+
+
+setup_paralelo_GE:
+  description: "Estrategia para optimizar el tiempo de los técnicos de Grip & Electric (G&E) permitiéndoles montar la siguiente escena mientras se filma la actual."
+  technical_implications:
+    - "Al inicio del día, todo el crew de G&E monta en conjunto la primera escena."
+    - "Una vez que la filmación de la primera escena comienza, parte o todo el equipo G&E se traslada a la siguiente área para montar el próximo setup."
+    - "Permite adelantar el montaje de iluminación y grip, reduciendo tiempos muertos entre escenas."
+    - "Solo es viable si se dispone de suficiente cantidad de luces, grip y cableado para montar dos escenas simultáneamente sin compartir recursos."
+  creative_consequences:
+    - "Al tener la siguiente escena lista antes de que llegue el DP y el Director, se puede aprovechar mejor el tiempo creativo en cámara y dirección."
+    - "Permite mantener la calidad visual sin sacrificar ritmo de rodaje, siempre que los setups paralelos sean supervisados correctamente."
+    - "Si no se planifica bien, puede comprometer la consistencia estética entre escenas o causar errores de montaje por falta de supervisión del DP."
+  logistical_impact:
+    - "Requiere un número suficiente de técnicos G&E para dividir el equipo entre montaje y rodaje activo."
+    - "Implica un inventario adicional de luces, grip y accesorios, aumentando el costo y la logística de transporte."
+    - "La eficiencia real depende de que el tiempo de montaje paralelo sea menor que la duración de la filmación de la escena anterior."
+    - "Si el crew termina de montar después de que la escena anterior haya concluido, el ahorro de tiempo desaparece o incluso puede invertirse."
+  best_practices:
+    - "Activa esta opción solo si se cuenta con recursos y personal suficientes para montar dos setups completos a la vez."
+    - "Evalúa si es más rápido reubicar las luces y grip de la escena anterior que montar desde cero con equipo adicional."
+    - "Supervisa la coordinación entre DP, Gaffer y Key Grip para asegurar consistencia y seguridad durante los montajes paralelos."
+    - "Útil en rodajes con múltiples locaciones dentro de un mismo espacio o en días con muchas escenas planificadas."
+
+
+
+setup_paralelo_GE:
+  description: "Estrategia para optimizar el tiempo de los técnicos de Grip & Electric (G&E) permitiéndoles montar la siguiente escena mientras se filma la actual."
+  technical_implications:
+    - "Al inicio del día, todo el crew de G&E monta en conjunto la primera escena."
+    - "Una vez que la filmación de la primera escena comienza, parte o todo el equipo G&E se traslada a la siguiente área para montar el próximo setup."
+    - "Permite adelantar el montaje de iluminación y grip, reduciendo tiempos muertos entre escenas."
+    - "Solo es viable si se dispone de suficiente cantidad de luces, grip y cableado para montar dos escenas simultáneamente sin compartir recursos."
+    - "Activar esta opción requiere tiempo en preproducción para que el DP, el Gaffer y el Key Grip planifiquen los esquemas de iluminación de cada escena con anticipación."
+    - "Si no existe tiempo o presupuesto para esa planificación conjunta, esta estrategia no es viable ni eficiente."
+  creative_consequences:
+    - "Al tener la siguiente escena lista antes de que lleguen el DP y el Director, se puede aprovechar mejor el tiempo creativo en cámara y dirección."
+    - "Permite mantener la calidad visual sin sacrificar ritmo de rodaje, siempre que los setups paralelos sean supervisados correctamente."
+    - "Si no se planifica bien, puede comprometer la consistencia estética entre escenas o causar errores de montaje por falta de supervisión del DP."
+  logistical_impact:
+    - "Requiere un número suficiente de técnicos G&E para dividir el equipo entre montaje y rodaje activo."
+    - "Implica un inventario adicional de luces, grip y accesorios, aumentando el costo y la logística de transporte."
+    - "La eficiencia real depende de que el tiempo de montaje paralelo sea menor que la duración de la filmación de la escena anterior."
+    - "Si el crew termina de montar después de que la escena anterior haya concluido, el ahorro de tiempo desaparece o incluso puede invertirse."
+  best_practices:
+    - "Activa esta opción solo si se cuenta con recursos y personal suficientes para montar dos setups completos a la vez."
+    - "Asegúrate de que el DP, Gaffer y Key Grip coordinen previamente los esquemas de iluminación en preproducción."
+    - "Evalúa si es más rápido reubicar las luces y grip de la escena anterior que montar desde cero con equipo adicional."
+    - "Supervisa la coordinación entre DP, Gaffer y Key Grip para asegurar consistencia y seguridad durante los montajes paralelos."
+    - "Útil en rodajes con múltiples locaciones dentro de un mismo espacio o en días con muchas escenas planificadas."
+
+
+
+doble_crew_GE:
+  description: "Estrategia para optimizar el tiempo en el set dividiendo el equipo de Grip & Electric (G&E) en dos crews que trabajan simultáneamente en diferentes escenas o áreas de filmación."
+  technical_implications:
+    - "Desde el inicio del día, el equipo G&E se divide en dos grupos: uno monta una escena en un área, mientras el otro monta otra escena en otra área."
+    - "Permite adelantar el montaje de dos setups completos en paralelo, reduciendo los tiempos de espera entre escenas."
+    - "Solo es viable si se dispone de suficientes luces, grip y cableado para montar dos escenas simultáneamente sin compartir recursos."
+    - "Esta estrategia es más efectiva cuando hay pocas tomas por escena, ya que Director, DP y talentos pueden moverse rápidamente entre sets listos."
+    - "Puede haber momentos durante el día donde se deba esperar a que ambos crews terminen de montar, dependiendo del ritmo de rodaje."
+    - "Requiere planificación previa en preproducción entre el DP, el Gaffer y el Key Grip para definir los esquemas de iluminación de cada escena."
+    - "Si no existe tiempo o presupuesto para esa planificación, la estrategia no es viable ni eficiente."
+  creative_consequences:
+    - "Permite mantener el flujo creativo del Director y el DP, ya que pueden pasar de una escena a otra sin interrupciones largas."
+    - "Al tener setups listos por adelantado, se preserva la continuidad visual y el ritmo de trabajo del equipo artístico."
+    - "Si no hay coordinación adecuada, pueden generarse inconsistencias lumínicas o errores de diseño entre escenas montadas por diferentes crews."
+  logistical_impact:
+    - "Requiere un equipo de G&E más numeroso y un inventario duplicado de luces y gripería."
+    - "Aumenta los costos de producción por personal adicional y alquiler de equipo extra."
+    - "Reduce tiempos muertos de montaje, permitiendo filmar más escenas en el mismo día."
+    - "Debe evaluarse si mover las luces y gripería del primer set a la siguiente área sería más rápido que montar desde cero."
+  best_practices:
+    - "Activa esta opción solo si el proyecto cuenta con presupuesto y recursos suficientes para sostener dos crews completos de G&E."
+    - "Coordina durante la preproducción los esquemas de iluminación de cada escena junto al Gaffer y Key Grip."
+    - "Evalúa si la cantidad de planos por escena justifica la división del crew (más efectivo con escenas cortas o setups simples)."
+    - "Supervisa que ambos crews mantengan coherencia visual y sigan las directrices del DP."
+    - "Útil en rodajes intensivos con muchas locaciones o escenas cortas donde la eficiencia temporal es prioritaria."
+
+
+
+transicion_siguiente_escena:
+  description: "Tiempo necesario para que todo el equipo —incluyendo Director, DP, talentos, cámara, video assist, agencia y cliente— se desplace físicamente a la siguiente escena y apruebe el primer tiro antes de continuar filmando."
+  technical_implications:
+    - "Incluye el movimiento físico del equipo de filmación, actores, monitores y personal de apoyo entre áreas o locaciones."
+    - "También abarca el tiempo requerido para revisar el nuevo set, posicionar cámara, ajustar monitorización y obtener aprobación visual antes del primer plano."
+    - "Este tiempo no contempla el montaje de luces y grip (cubierto por las estrategias de setup paralelo o doble crew)."
+    - "Afecta directamente la eficiencia de estrategias como 'setup paralelo' y 'doble crew', ya que su ahorro depende de que este tiempo sea menor que el tiempo de montaje técnico."
+  creative_consequences:
+    - "Permite al Director y al DP verificar la coherencia estética y narrativa antes de iniciar la nueva escena."
+    - "Ofrece un espacio breve para ajustar blocking, cámara y continuidad visual."
+    - "Transiciones demasiado rápidas pueden reducir la oportunidad de revisión artística o generar inconsistencias visuales."
+  logistical_impact:
+    - "Determina el ritmo real de filmación entre escenas, independientemente de la velocidad del crew técnico."
+    - "Cuanto más grande sea el equipo (producción, agencia, cliente, talentos), más tiempo se requiere para el desplazamiento y aprobación."
+    - "Impacta directamente el número total de escenas que pueden completarse en una jornada."
+  best_practices:
+    - "Planifica rutas de movimiento cortas entre escenas para minimizar tiempos de transición."
+    - "Coordina con producción y G&E para sincronizar el fin del montaje con la llegada del Director y el DP."
+    - "Permite tiempo suficiente para aprobación visual de la agencia y cliente antes de iniciar la filmación."
+    - "Evalúa este tiempo junto con las estrategias de setup paralelo o doble crew para estimar el ahorro real de tiempo en el día."
+
+
+
+detalle_por_escena:
+  description: "Permite especificar parámetros individuales para cada escena, ajustando el número de planos, el tiempo por plano y la locación de forma más precisa que los valores globales."
+  technical_implications:
+    - "Cada escena puede tener su propio número de planos, diferente al promedio global definido en los ajustes generales."
+    - "Permite asignar tiempos de filmación personalizados por plano, adaptados a la complejidad o duración de la acción de cada escena."
+    - "Permite definir qué escenas ocurren en otra locación, lo cual afecta los tiempos de traslado y montaje (company move)."
+    - "Los cambios realizados aquí reemplazan los promedios globales para esa escena específica en el cálculo del plan de rodaje."
+  creative_consequences:
+    - "Ofrece flexibilidad para equilibrar el ritmo visual del proyecto: algunas escenas pueden tener más cobertura y otras menos."
+    - "Permite priorizar la inversión de tiempo en las escenas más importantes narrativamente o visualmente."
+    - "Ayuda al DP y Director a planificar con precisión cómo se distribuirá el tiempo creativo durante el día."
+  logistical_impact:
+    - "Afecta directamente el total de tiempo de filmación diario, ya que modifica el número de planos y minutos asignados por escena."
+    - "Escenas marcadas en otra locación activan automáticamente los tiempos de company move y de setup correspondientes."
+    - "Permite a producción anticipar dónde se concentrarán los recursos y tiempos más demandantes del día."
+  best_practices:
+    - "Utiliza esta sección para detallar escenas con necesidades especiales (por ejemplo, más planos o iluminación compleja)."
+    - "Equilibra el tiempo total de filmación asegurando que las escenas principales reciban prioridad sin exceder la jornada prevista."
+    - "Revisa que los tiempos personalizados sean coherentes con el tamaño del crew y la cantidad de luces disponible."
+    - "Marca con precisión las escenas que ocurren en otra locación para obtener un plan de rodaje realista."
+
+
+
+orden_y_horario:
+  description: "Permite definir el orden en que se filmarán las escenas, la hora de inicio de rodaje y la inclusión o exclusión de pausas como desayuno y almuerzo dentro del plan de rodaje."
+  technical_implications:
+    - "El campo de orden de escenas permite reorganizar la secuencia de filmación según criterios logísticos o creativos."
+    - "Filmar fuera de orden puede reducir tiempos de montaje y transporte, ya que se pueden agrupar todas las escenas por locación antes de moverse a otra."
+    - "El botón 'Breakfast' permite ocultar la línea de 'Call para desayuno' en el cronograma, sin afectar el tiempo total de filmación."
+    - "El botón 'Lunch Break' elimina la línea de 'BREAK FOR LUNCH' del cronograma y reduce el tiempo total disponible para rodaje."
+    - "Eliminar el break de almuerzo modifica el cálculo del tiempo total de filmación y puede alterar la duración efectiva del día de rodaje."
+  creative_consequences:
+    - "Filmar fuera de orden permite al Director y DP mantener consistencia visual por locación, facilitando continuidad lumínica y control estético."
+    - "Permite aprovechar condiciones de luz natural o disponibilidad de talento en horarios específicos."
+    - "Requiere una cuidadosa planificación para asegurar coherencia narrativa y continuidad actoral en postproducción."
+  logistical_impact:
+    - "Ordenar las escenas por locación reduce tiempos de company move y aumenta la eficiencia general del rodaje."
+    - "Eliminar el 'Lunch Break' solo es viable cuando la jornada total de rodaje (después de montaje) no supera las 6 horas, de acuerdo con normas sindicales y de bienestar laboral."
+    - "Si el tiempo total de filmación excede las 6 horas continuas, el break de almuerzo es obligatorio según la mayoría de las uniones y contratos de producción."
+    - "Cuando la jornada incluye un montaje inicial prolongado, el break puede moverse justo después de dicho montaje para cumplir las 6 horas posteriores sin interrupciones."
+    - "En rodajes cortos (5 horas o menos), puede eliminarse el break de almuerzo sin incumplir normas laborales."
+  best_practices:
+    - "Agrupa escenas por locación o tipo de setup para minimizar tiempos de traslado y montaje."
+    - "Solo elimina el break de almuerzo si el tiempo efectivo de filmación posterior es de 6 horas o menos."
+    - "Coordina con producción y sindicato antes de remover descansos para evitar incumplimientos laborales."
+    - "Planifica el orden de escenas teniendo en cuenta factores como continuidad, disponibilidad de talento, luz natural y eficiencia del crew."
+
+
+
+hora_de_comienzo:
+  description: "Permite al usuario establecer la hora exacta de inicio de la filmación. Al modificar este valor, el sistema ajusta automáticamente todo el cronograma del día."
+  technical_implications:
+    - "Define el punto de partida desde el cual se calculan todas las actividades del plan de rodaje: call de crew, montaje, filmación de escenas y breaks."
+    - "Afecta directamente la hora estimada de finalización y el cumplimiento de los límites de jornada laboral."
+    - "Permite correr diferentes escenarios para encontrar el horario más eficiente según la disponibilidad de locaciones, talentos o restricciones de luz natural."
+    - "Cualquier cambio en la hora de comienzo desplaza automáticamente todos los bloques del cronograma manteniendo la misma estructura temporal."
+  creative_consequences:
+    - "Permite al DP y Director ajustar el rodaje para aprovechar mejor la luz natural según la dirección solar o las condiciones climáticas."
+    - "Facilita planificar escenas que requieren horas específicas del día, como amaneceres o atardeceres."
+    - "Ayuda a equilibrar energía y rendimiento de talentos en función de su disponibilidad y requerimientos de actuación."
+  logistical_impact:
+    - "Determina la hora de call del crew y la logística de transporte, catering y horarios sindicales."
+    - "Influye en el costo de producción, especialmente si se entra en horarios nocturnos u horas extra."
+    - "Permite al productor balancear la eficiencia del día con las limitaciones operativas del equipo y locaciones."
+  best_practices:
+    - "Evalúa múltiples escenarios de hora de inicio considerando disponibilidad de locación, tránsito, luz natural y descansos sindicales."
+    - "Evita comenzar demasiado temprano si la locación o el talento no están disponibles a esa hora."
+    - "Considera comenzar temprano en días con muchas escenas o company moves para maximizar las horas útiles de rodaje."
+    - "Utiliza esta herramienta para planificar estratégicamente el flujo del día, no solo para definir la hora de call."
+
+
+
+tiempos_calculados:
+  description: "Valores generados automáticamente por el sistema en función de los parámetros definidos por el usuario. Reflejan estimaciones clave del ritmo de rodaje y la duración total de la jornada."
+  
+  tiempo_total_de_filmacion:
+    description: "Duración total estimada de la jornada de filmación desde el inicio hasta el final, incluyendo montaje, rodaje, company moves y breaks."
+    technical_implications:
+      - "Se calcula sumando todos los tiempos individuales definidos: ajustes entre planos, company moves, transiciones, tiempos por plano y breaks."
+      - "Cambia dinámicamente al modificar cualquiera de los parámetros globales o individuales por escena."
+    creative_consequences:
+      - "Define cuántas oportunidades creativas tiene el equipo durante el día (cantidad de escenas y planos posibles)."
+      - "Un tiempo total muy ajustado puede limitar la experimentación o improvisación artística."
+    logistical_impact:
+      - "Afecta directamente el cumplimiento de la jornada laboral permitida por los sindicatos."
+      - "Permite a producción estimar costos diarios de crew y locación."
+    best_practices:
+      - "Verifica que el tiempo total no exceda las 12 horas estándar de jornada."
+      - "Deja márgenes de al menos 30 minutos para imprevistos antes de la hora de wrap."
+
+  tiempo_promedio_por_plano:
+    description: "Promedio de tiempo disponible para filmar cada plano dentro del día, considerando todas las escenas planificadas."
+    technical_implications:
+      - "Se calcula dividiendo el tiempo total disponible para rodaje entre el número total de planos planificados."
+      - "Refleja la eficiencia operativa del plan y la presión temporal sobre el DP y el Director."
+    creative_consequences:
+      - "Menor tiempo por plano puede comprometer la calidad visual o de actuación."
+      - "Mayor tiempo por plano permite exploración creativa y más repeticiones."
+    logistical_impact:
+      - "Útil para ajustar expectativas del cliente o agencia sobre la velocidad de rodaje."
+      - "Sirve como indicador para evaluar si la cantidad de planos es realista dentro del día."
+    best_practices:
+      - "Mantén el promedio entre 15–30 minutos por plano para rodajes publicitarios o narrativos estándar."
+      - "Aumenta este promedio en escenas con acciones largas o iluminación compleja."
+
+  call_oficial_primer_setup:
+    description: "Tiempo asignado para el primer montaje de cámara e iluminación del día antes del inicio de la filmación del primer plano."
+    technical_implications:
+      - "Incluye el tiempo de preparación técnica inicial del crew G&E, cámara y arte."
+      - "Puede variar según el nivel de setup de iluminación (básico, intermedio, avanzado)."
+    creative_consequences:
+      - "Determina la calidad del primer setup del día, que suele marcar el estándar visual para el resto del rodaje."
+    logistical_impact:
+      - "Afecta la hora real del primer take; un montaje más largo retrasa todo el cronograma."
+    best_practices:
+      - "Asigna entre 1–2 horas para el primer setup del día dependiendo de la complejidad."
+      - "Evita programar escenas críticas como la primera filmada del día si el montaje es complejo."
+
+  setup_proximo_plano:
+    description: "Tiempo promedio estimado para ajustar cámara, luces y arte antes de filmar el siguiente plano dentro de la misma escena."
+    technical_implications:
+      - "Calculado en base al parámetro global 'Tiempo de ajuste entre plano'."
+      - "Refleja la eficiencia del crew G&E y la complejidad del setup de iluminación."
+    creative_consequences:
+      - "Menos tiempo puede reducir control visual entre planos; más tiempo permite mayor consistencia estética."
+    logistical_impact:
+      - "Influye directamente en el número total de planos que se pueden rodar por día."
+    best_practices:
+      - "Asegura que este valor sea realista según el tamaño del crew y el nivel de iluminación seleccionado."
+
+  setup_proxima_escena:
+    description: "Tiempo requerido para preparar el siguiente setup dentro de la misma locación antes de continuar con la siguiente escena."
+    technical_implications:
+      - "Depende de la complejidad de la escena siguiente y el tamaño del equipo G&E."
+      - "Usualmente menor que un company move, ya que no requiere transporte de todo el equipo."
+    creative_consequences:
+      - "Permite ajustar iluminación y blocking sin perder continuidad de look en la misma locación."
+    logistical_impact:
+      - "Influye en la fluidez del día y en cuántas escenas pueden cubrirse en una misma locación."
+    best_practices:
+      - "Planifica las escenas por orden de setups similares para minimizar el tiempo de transición."
+
+  company_move:
+    description: "Tiempo estimado para desmontar, transportar y volver a montar el equipo en una nueva locación antes de continuar la filmación."
+    technical_implications:
+      - "Basado en el parámetro global 'Tiempo promedio de company move'."
+      - "Incluye carga, transporte, descarga, montaje y pruebas de cámara e iluminación."
+    creative_consequences:
+      - "Un company move largo puede romper el ritmo creativo o afectar continuidad lumínica."
+    logistical_impact:
+      - "Reduce el tiempo disponible para filmar y aumenta costos por horas extra y transporte."
+    best_practices:
+      - "Minimiza los company moves agrupando escenas por locación o cercanía geográfica."
+      - "Incluye siempre un margen de seguridad adicional al tiempo estimado."
+
+
+
+modo_de_vista_schedule:
+  description: "Permite alternar entre dos modos de visualización del plan de rodaje: una versión resumida (Summarized) y una versión detallada (Detailed)."
+  summarized:
+    description: "Muestra una versión compacta del plan de rodaje donde se agrupan los tiempos de filmación por escena."
+    technical_implications:
+      - "Resume los tiempos de rodaje, ajustes y transiciones en bloques globales por escena."
+      - "No muestra cada plano individual ni los tiempos de ajustes entre planos."
+      - "Ideal para revisiones rápidas con producción, agencia o cliente donde solo se requiere una visión general del día."
+    creative_consequences:
+      - "Permite al Director y al DP visualizar el flujo general del día sin distraerse con los detalles técnicos."
+      - "Ayuda a evaluar la distribución de tiempo por escena y priorizar aquellas más importantes narrativamente."
+    logistical_impact:
+      - "Facilita la comunicación entre departamentos no técnicos al simplificar la estructura del schedule."
+      - "Permite identificar de un vistazo los bloques de filmación y los company moves."
+    best_practices:
+      - "Usa esta vista para reuniones con producción o cuando se necesite un resumen general del día."
+      - "No utilizarla para revisar tiempos técnicos específicos o ajustes entre planos."
+  
+  detailed:
+    description: "Muestra una versión completa del plan de rodaje con el detalle toma por toma, incluyendo tiempos de ajustes, transiciones y company moves."
+    technical_implications:
+      - "Incluye información precisa sobre la duración de cada plano, ajustes de cámara e iluminación, y tiempos intermedios."
+      - "Permite una visión granular del ritmo de rodaje, útil para el DP, el 1st AD y el Gaffer."
+      - "Requiere más tiempo de lectura y análisis, pero ofrece un control total sobre la planificación técnica."
+    creative_consequences:
+      - "Permite al DP y Director evaluar cómo fluye la narrativa visual escena por escena y plano por plano."
+      - "Facilita identificar dónde conviene ajustar tiempo o redistribuir recursos sin afectar la historia."
+    logistical_impact:
+      - "Es la versión más útil para planificar recursos y personal técnico, ya que muestra todos los movimientos y montajes previstos."
+      - "Permite anticipar posibles cuellos de botella en los tiempos de ajuste o transiciones."
+    best_practices:
+      - "Usa esta vista durante la planificación técnica y la coordinación entre departamentos (DP, AD, Gaffer, Key Grip)."
+      - "Ideal para generar reportes técnicos o documentos de trabajo internos del equipo de cámara e iluminación."
+
+
+
+exportacion:
+  description: "Opciones que permiten exportar la información del plan de rodaje generado por el sistema en diferentes formatos para su uso, revisión o personalización fuera de la plataforma."
+  
+  dop_suggested_schedule:
+    description: "Cronograma técnico detallado generado automáticamente según los parámetros seleccionados. Refleja las decisiones del usuario interpretadas bajo la lógica de un Director de Fotografía (DoP)."
+    technical_implications:
+      - "El sistema traduce los valores ingresados en un desglose cronológico de montaje, filmación, transiciones y company moves."
+      - "Sirve como base para las exportaciones y cálculos automáticos de tiempo total, promedio por plano y recursos requeridos."
+    creative_consequences:
+      - "Permite visualizar cómo las decisiones de rodaje afectan el flujo narrativo y la carga de trabajo del equipo."
+      - "Facilita comunicación entre el DoP, el Director y Producción sobre la viabilidad de las metas creativas."
+    logistical_impact:
+      - "Se utiliza como documento guía durante el rodaje para mantener la sincronización entre departamentos."
+    best_practices:
+      - "Revisar el schedule detallado antes de exportarlo para confirmar que los tiempos y escenas estén alineados con la visión creativa."
+
+  exportar_csv:
+    description: "Genera un archivo .CSV editable que contiene el desglose del plan de rodaje en formato tabular."
+    technical_implications:
+      - "El archivo puede abrirse en Excel, Numbers o Google Sheets."
+      - "Permite modificar manualmente la tabla generada: agregar columnas, reordenar filas o recalcular tiempos."
+      - "Incluye todos los campos del DoP’s Suggested Shooting Schedule en formato de texto estructurado."
+    creative_consequences:
+      - "Permite al DP o al 1st AD personalizar la presentación del plan según las necesidades del proyecto o cliente."
+      - "Facilita la colaboración con Producción al poder compartir versiones editables y comentables."
+    logistical_impact:
+      - "Ideal para reportes o planillas internas donde se requiera análisis y personalización de datos."
+    best_practices:
+      - "Usar este formato si se planea hacer ajustes o combinar el plan con otros documentos de producción."
+      - "Guardar una copia del CSV antes de modificarlo, para conservar la versión original generada por el sistema."
+
+  exportar_pdf:
+    description: "Genera un documento PDF listo para presentación o distribución."
+    technical_implications:
+      - "El PDF incluye: tarjetas de tiempo (time cards), resumen de configuraciones seleccionadas por el usuario y el schedule completo."
+      - "Formato optimizado para impresión o envío digital sin posibilidad de edición directa."
+    creative_consequences:
+      - "Permite entregar una versión formal y visualmente limpia del plan de rodaje a cliente, agencia o crew."
+      - "Sirve como documento de referencia final aprobado para el día de filmación."
+    logistical_impact:
+      - "Ideal para circulación oficial y control de versiones del schedule."
+    best_practices:
+      - "Usar esta opción una vez el schedule esté completamente validado."
+      - "Asegurarse de que los tiempos reflejen la versión final antes de exportar a PDF."
+
+
+
